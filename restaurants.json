@@ -1,0 +1,3002 @@
+[
+  {
+    "restaurant_id": 1,
+    "restaurant_name": "Restaurant_1",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 2,
+    "restaurant_name": "Restaurant_2",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 3,
+    "restaurant_name": "Restaurant_3",
+    "cuisine": "Mexican",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 4,
+    "restaurant_name": "Restaurant_4",
+    "cuisine": "Chinese",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 5,
+    "restaurant_name": "Restaurant_5",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 6,
+    "restaurant_name": "Restaurant_6",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 7,
+    "restaurant_name": "Restaurant_7",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 8,
+    "restaurant_name": "Restaurant_8",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 9,
+    "restaurant_name": "Restaurant_9",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 10,
+    "restaurant_name": "Restaurant_10",
+    "cuisine": "Chinese",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 11,
+    "restaurant_name": "Restaurant_11",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 12,
+    "restaurant_name": "Restaurant_12",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 13,
+    "restaurant_name": "Restaurant_13",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 14,
+    "restaurant_name": "Restaurant_14",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 15,
+    "restaurant_name": "Restaurant_15",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 16,
+    "restaurant_name": "Restaurant_16",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 17,
+    "restaurant_name": "Restaurant_17",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 18,
+    "restaurant_name": "Restaurant_18",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 19,
+    "restaurant_name": "Restaurant_19",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 20,
+    "restaurant_name": "Restaurant_20",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 21,
+    "restaurant_name": "Restaurant_21",
+    "cuisine": "Indian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 22,
+    "restaurant_name": "Restaurant_22",
+    "cuisine": "Chinese",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 23,
+    "restaurant_name": "Restaurant_23",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 24,
+    "restaurant_name": "Restaurant_24",
+    "cuisine": "Mexican",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 25,
+    "restaurant_name": "Restaurant_25",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 26,
+    "restaurant_name": "Restaurant_26",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 27,
+    "restaurant_name": "Restaurant_27",
+    "cuisine": "Italian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 28,
+    "restaurant_name": "Restaurant_28",
+    "cuisine": "Chinese",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 29,
+    "restaurant_name": "Restaurant_29",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 30,
+    "restaurant_name": "Restaurant_30",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 31,
+    "restaurant_name": "Restaurant_31",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 32,
+    "restaurant_name": "Restaurant_32",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 33,
+    "restaurant_name": "Restaurant_33",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 34,
+    "restaurant_name": "Restaurant_34",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 35,
+    "restaurant_name": "Restaurant_35",
+    "cuisine": "Chinese",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 36,
+    "restaurant_name": "Restaurant_36",
+    "cuisine": "Italian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 37,
+    "restaurant_name": "Restaurant_37",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 38,
+    "restaurant_name": "Restaurant_38",
+    "cuisine": "Italian",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 39,
+    "restaurant_name": "Restaurant_39",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 40,
+    "restaurant_name": "Restaurant_40",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 41,
+    "restaurant_name": "Restaurant_41",
+    "cuisine": "Mexican",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 42,
+    "restaurant_name": "Restaurant_42",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 43,
+    "restaurant_name": "Restaurant_43",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 44,
+    "restaurant_name": "Restaurant_44",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 45,
+    "restaurant_name": "Restaurant_45",
+    "cuisine": "Mexican",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 46,
+    "restaurant_name": "Restaurant_46",
+    "cuisine": "Chinese",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 47,
+    "restaurant_name": "Restaurant_47",
+    "cuisine": "Indian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 48,
+    "restaurant_name": "Restaurant_48",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 49,
+    "restaurant_name": "Restaurant_49",
+    "cuisine": "Italian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 50,
+    "restaurant_name": "Restaurant_50",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 51,
+    "restaurant_name": "Restaurant_51",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 52,
+    "restaurant_name": "Restaurant_52",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 53,
+    "restaurant_name": "Restaurant_53",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 54,
+    "restaurant_name": "Restaurant_54",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 55,
+    "restaurant_name": "Restaurant_55",
+    "cuisine": "Indian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 56,
+    "restaurant_name": "Restaurant_56",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 57,
+    "restaurant_name": "Restaurant_57",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 58,
+    "restaurant_name": "Restaurant_58",
+    "cuisine": "Indian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 59,
+    "restaurant_name": "Restaurant_59",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 60,
+    "restaurant_name": "Restaurant_60",
+    "cuisine": "Mexican",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 61,
+    "restaurant_name": "Restaurant_61",
+    "cuisine": "Italian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 62,
+    "restaurant_name": "Restaurant_62",
+    "cuisine": "Indian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 63,
+    "restaurant_name": "Restaurant_63",
+    "cuisine": "Italian",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 64,
+    "restaurant_name": "Restaurant_64",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 65,
+    "restaurant_name": "Restaurant_65",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 66,
+    "restaurant_name": "Restaurant_66",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 67,
+    "restaurant_name": "Restaurant_67",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 68,
+    "restaurant_name": "Restaurant_68",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 69,
+    "restaurant_name": "Restaurant_69",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 70,
+    "restaurant_name": "Restaurant_70",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 71,
+    "restaurant_name": "Restaurant_71",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 72,
+    "restaurant_name": "Restaurant_72",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 73,
+    "restaurant_name": "Restaurant_73",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 74,
+    "restaurant_name": "Restaurant_74",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 75,
+    "restaurant_name": "Restaurant_75",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 76,
+    "restaurant_name": "Restaurant_76",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 77,
+    "restaurant_name": "Restaurant_77",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 78,
+    "restaurant_name": "Restaurant_78",
+    "cuisine": "Indian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 79,
+    "restaurant_name": "Restaurant_79",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 80,
+    "restaurant_name": "Restaurant_80",
+    "cuisine": "Italian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 81,
+    "restaurant_name": "Restaurant_81",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 82,
+    "restaurant_name": "Restaurant_82",
+    "cuisine": "Chinese",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 83,
+    "restaurant_name": "Restaurant_83",
+    "cuisine": "Chinese",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 84,
+    "restaurant_name": "Restaurant_84",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 85,
+    "restaurant_name": "Restaurant_85",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 86,
+    "restaurant_name": "Restaurant_86",
+    "cuisine": "Indian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 87,
+    "restaurant_name": "Restaurant_87",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 88,
+    "restaurant_name": "Restaurant_88",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 89,
+    "restaurant_name": "Restaurant_89",
+    "cuisine": "Indian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 90,
+    "restaurant_name": "Restaurant_90",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 91,
+    "restaurant_name": "Restaurant_91",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 92,
+    "restaurant_name": "Restaurant_92",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 93,
+    "restaurant_name": "Restaurant_93",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 94,
+    "restaurant_name": "Restaurant_94",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 95,
+    "restaurant_name": "Restaurant_95",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 96,
+    "restaurant_name": "Restaurant_96",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 97,
+    "restaurant_name": "Restaurant_97",
+    "cuisine": "Mexican",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 98,
+    "restaurant_name": "Restaurant_98",
+    "cuisine": "Indian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 99,
+    "restaurant_name": "Restaurant_99",
+    "cuisine": "Italian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 100,
+    "restaurant_name": "Restaurant_100",
+    "cuisine": "Indian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 101,
+    "restaurant_name": "Restaurant_101",
+    "cuisine": "Mexican",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 102,
+    "restaurant_name": "Restaurant_102",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 103,
+    "restaurant_name": "Restaurant_103",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 104,
+    "restaurant_name": "Restaurant_104",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 105,
+    "restaurant_name": "Restaurant_105",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 106,
+    "restaurant_name": "Restaurant_106",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 107,
+    "restaurant_name": "Restaurant_107",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 108,
+    "restaurant_name": "Restaurant_108",
+    "cuisine": "Chinese",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 109,
+    "restaurant_name": "Restaurant_109",
+    "cuisine": "Chinese",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 110,
+    "restaurant_name": "Restaurant_110",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 111,
+    "restaurant_name": "Restaurant_111",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 112,
+    "restaurant_name": "Restaurant_112",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 113,
+    "restaurant_name": "Restaurant_113",
+    "cuisine": "Chinese",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 114,
+    "restaurant_name": "Restaurant_114",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 115,
+    "restaurant_name": "Restaurant_115",
+    "cuisine": "Chinese",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 116,
+    "restaurant_name": "Restaurant_116",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 117,
+    "restaurant_name": "Restaurant_117",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 118,
+    "restaurant_name": "Restaurant_118",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 119,
+    "restaurant_name": "Restaurant_119",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 120,
+    "restaurant_name": "Restaurant_120",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 121,
+    "restaurant_name": "Restaurant_121",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 122,
+    "restaurant_name": "Restaurant_122",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 123,
+    "restaurant_name": "Restaurant_123",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 124,
+    "restaurant_name": "Restaurant_124",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 125,
+    "restaurant_name": "Restaurant_125",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 126,
+    "restaurant_name": "Restaurant_126",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 127,
+    "restaurant_name": "Restaurant_127",
+    "cuisine": "Chinese",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 128,
+    "restaurant_name": "Restaurant_128",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 129,
+    "restaurant_name": "Restaurant_129",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 130,
+    "restaurant_name": "Restaurant_130",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 131,
+    "restaurant_name": "Restaurant_131",
+    "cuisine": "Italian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 132,
+    "restaurant_name": "Restaurant_132",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 133,
+    "restaurant_name": "Restaurant_133",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 134,
+    "restaurant_name": "Restaurant_134",
+    "cuisine": "Mexican",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 135,
+    "restaurant_name": "Restaurant_135",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 136,
+    "restaurant_name": "Restaurant_136",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 137,
+    "restaurant_name": "Restaurant_137",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 138,
+    "restaurant_name": "Restaurant_138",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 139,
+    "restaurant_name": "Restaurant_139",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 140,
+    "restaurant_name": "Restaurant_140",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 141,
+    "restaurant_name": "Restaurant_141",
+    "cuisine": "Mexican",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 142,
+    "restaurant_name": "Restaurant_142",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 143,
+    "restaurant_name": "Restaurant_143",
+    "cuisine": "Chinese",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 144,
+    "restaurant_name": "Restaurant_144",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 145,
+    "restaurant_name": "Restaurant_145",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 146,
+    "restaurant_name": "Restaurant_146",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 147,
+    "restaurant_name": "Restaurant_147",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 148,
+    "restaurant_name": "Restaurant_148",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 149,
+    "restaurant_name": "Restaurant_149",
+    "cuisine": "Mexican",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 150,
+    "restaurant_name": "Restaurant_150",
+    "cuisine": "Indian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 151,
+    "restaurant_name": "Restaurant_151",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 152,
+    "restaurant_name": "Restaurant_152",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 153,
+    "restaurant_name": "Restaurant_153",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 154,
+    "restaurant_name": "Restaurant_154",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 155,
+    "restaurant_name": "Restaurant_155",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 156,
+    "restaurant_name": "Restaurant_156",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 157,
+    "restaurant_name": "Restaurant_157",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 158,
+    "restaurant_name": "Restaurant_158",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 159,
+    "restaurant_name": "Restaurant_159",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 160,
+    "restaurant_name": "Restaurant_160",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 161,
+    "restaurant_name": "Restaurant_161",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 162,
+    "restaurant_name": "Restaurant_162",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 163,
+    "restaurant_name": "Restaurant_163",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 164,
+    "restaurant_name": "Restaurant_164",
+    "cuisine": "Italian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 165,
+    "restaurant_name": "Restaurant_165",
+    "cuisine": "Mexican",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 166,
+    "restaurant_name": "Restaurant_166",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 167,
+    "restaurant_name": "Restaurant_167",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 168,
+    "restaurant_name": "Restaurant_168",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 169,
+    "restaurant_name": "Restaurant_169",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 170,
+    "restaurant_name": "Restaurant_170",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 171,
+    "restaurant_name": "Restaurant_171",
+    "cuisine": "Mexican",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 172,
+    "restaurant_name": "Restaurant_172",
+    "cuisine": "Italian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 173,
+    "restaurant_name": "Restaurant_173",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 174,
+    "restaurant_name": "Restaurant_174",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 175,
+    "restaurant_name": "Restaurant_175",
+    "cuisine": "Chinese",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 176,
+    "restaurant_name": "Restaurant_176",
+    "cuisine": "Italian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 177,
+    "restaurant_name": "Restaurant_177",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 178,
+    "restaurant_name": "Restaurant_178",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 179,
+    "restaurant_name": "Restaurant_179",
+    "cuisine": "Italian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 180,
+    "restaurant_name": "Restaurant_180",
+    "cuisine": "Chinese",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 181,
+    "restaurant_name": "Restaurant_181",
+    "cuisine": "Indian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 182,
+    "restaurant_name": "Restaurant_182",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 183,
+    "restaurant_name": "Restaurant_183",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 184,
+    "restaurant_name": "Restaurant_184",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 185,
+    "restaurant_name": "Restaurant_185",
+    "cuisine": "Mexican",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 186,
+    "restaurant_name": "Restaurant_186",
+    "cuisine": "Indian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 187,
+    "restaurant_name": "Restaurant_187",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 188,
+    "restaurant_name": "Restaurant_188",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 189,
+    "restaurant_name": "Restaurant_189",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 190,
+    "restaurant_name": "Restaurant_190",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 191,
+    "restaurant_name": "Restaurant_191",
+    "cuisine": "Indian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 192,
+    "restaurant_name": "Restaurant_192",
+    "cuisine": "Italian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 193,
+    "restaurant_name": "Restaurant_193",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 194,
+    "restaurant_name": "Restaurant_194",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 195,
+    "restaurant_name": "Restaurant_195",
+    "cuisine": "Indian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 196,
+    "restaurant_name": "Restaurant_196",
+    "cuisine": "Italian",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 197,
+    "restaurant_name": "Restaurant_197",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 198,
+    "restaurant_name": "Restaurant_198",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 199,
+    "restaurant_name": "Restaurant_199",
+    "cuisine": "Italian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 200,
+    "restaurant_name": "Restaurant_200",
+    "cuisine": "Chinese",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 201,
+    "restaurant_name": "Restaurant_201",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 202,
+    "restaurant_name": "Restaurant_202",
+    "cuisine": "Indian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 203,
+    "restaurant_name": "Restaurant_203",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 204,
+    "restaurant_name": "Restaurant_204",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 205,
+    "restaurant_name": "Restaurant_205",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 206,
+    "restaurant_name": "Restaurant_206",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 207,
+    "restaurant_name": "Restaurant_207",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 208,
+    "restaurant_name": "Restaurant_208",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 209,
+    "restaurant_name": "Restaurant_209",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 210,
+    "restaurant_name": "Restaurant_210",
+    "cuisine": "Indian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 211,
+    "restaurant_name": "Restaurant_211",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 212,
+    "restaurant_name": "Restaurant_212",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 213,
+    "restaurant_name": "Restaurant_213",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 214,
+    "restaurant_name": "Restaurant_214",
+    "cuisine": "Chinese",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 215,
+    "restaurant_name": "Restaurant_215",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 216,
+    "restaurant_name": "Restaurant_216",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 217,
+    "restaurant_name": "Restaurant_217",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 218,
+    "restaurant_name": "Restaurant_218",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 219,
+    "restaurant_name": "Restaurant_219",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 220,
+    "restaurant_name": "Restaurant_220",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 221,
+    "restaurant_name": "Restaurant_221",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 222,
+    "restaurant_name": "Restaurant_222",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 223,
+    "restaurant_name": "Restaurant_223",
+    "cuisine": "Italian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 224,
+    "restaurant_name": "Restaurant_224",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 225,
+    "restaurant_name": "Restaurant_225",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 226,
+    "restaurant_name": "Restaurant_226",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 227,
+    "restaurant_name": "Restaurant_227",
+    "cuisine": "Italian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 228,
+    "restaurant_name": "Restaurant_228",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 229,
+    "restaurant_name": "Restaurant_229",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 230,
+    "restaurant_name": "Restaurant_230",
+    "cuisine": "Chinese",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 231,
+    "restaurant_name": "Restaurant_231",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 232,
+    "restaurant_name": "Restaurant_232",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 233,
+    "restaurant_name": "Restaurant_233",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 234,
+    "restaurant_name": "Restaurant_234",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 235,
+    "restaurant_name": "Restaurant_235",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 236,
+    "restaurant_name": "Restaurant_236",
+    "cuisine": "Italian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 237,
+    "restaurant_name": "Restaurant_237",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 238,
+    "restaurant_name": "Restaurant_238",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 239,
+    "restaurant_name": "Restaurant_239",
+    "cuisine": "Indian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 240,
+    "restaurant_name": "Restaurant_240",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 241,
+    "restaurant_name": "Restaurant_241",
+    "cuisine": "Chinese",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 242,
+    "restaurant_name": "Restaurant_242",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 243,
+    "restaurant_name": "Restaurant_243",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 244,
+    "restaurant_name": "Restaurant_244",
+    "cuisine": "Italian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 245,
+    "restaurant_name": "Restaurant_245",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 246,
+    "restaurant_name": "Restaurant_246",
+    "cuisine": "Mexican",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 247,
+    "restaurant_name": "Restaurant_247",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 248,
+    "restaurant_name": "Restaurant_248",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 249,
+    "restaurant_name": "Restaurant_249",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 250,
+    "restaurant_name": "Restaurant_250",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 251,
+    "restaurant_name": "Restaurant_251",
+    "cuisine": "Chinese",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 252,
+    "restaurant_name": "Restaurant_252",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 253,
+    "restaurant_name": "Restaurant_253",
+    "cuisine": "Italian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 254,
+    "restaurant_name": "Restaurant_254",
+    "cuisine": "Indian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 255,
+    "restaurant_name": "Restaurant_255",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 256,
+    "restaurant_name": "Restaurant_256",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 257,
+    "restaurant_name": "Restaurant_257",
+    "cuisine": "Italian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 258,
+    "restaurant_name": "Restaurant_258",
+    "cuisine": "Indian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 259,
+    "restaurant_name": "Restaurant_259",
+    "cuisine": "Mexican",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 260,
+    "restaurant_name": "Restaurant_260",
+    "cuisine": "Indian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 261,
+    "restaurant_name": "Restaurant_261",
+    "cuisine": "Italian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 262,
+    "restaurant_name": "Restaurant_262",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 263,
+    "restaurant_name": "Restaurant_263",
+    "cuisine": "Indian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 264,
+    "restaurant_name": "Restaurant_264",
+    "cuisine": "Indian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 265,
+    "restaurant_name": "Restaurant_265",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 266,
+    "restaurant_name": "Restaurant_266",
+    "cuisine": "Italian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 267,
+    "restaurant_name": "Restaurant_267",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 268,
+    "restaurant_name": "Restaurant_268",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 269,
+    "restaurant_name": "Restaurant_269",
+    "cuisine": "Indian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 270,
+    "restaurant_name": "Restaurant_270",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 271,
+    "restaurant_name": "Restaurant_271",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 272,
+    "restaurant_name": "Restaurant_272",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 273,
+    "restaurant_name": "Restaurant_273",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 274,
+    "restaurant_name": "Restaurant_274",
+    "cuisine": "Mexican",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 275,
+    "restaurant_name": "Restaurant_275",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 276,
+    "restaurant_name": "Restaurant_276",
+    "cuisine": "Italian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 277,
+    "restaurant_name": "Restaurant_277",
+    "cuisine": "Mexican",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 278,
+    "restaurant_name": "Restaurant_278",
+    "cuisine": "Indian",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 279,
+    "restaurant_name": "Restaurant_279",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 280,
+    "restaurant_name": "Restaurant_280",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 281,
+    "restaurant_name": "Restaurant_281",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 282,
+    "restaurant_name": "Restaurant_282",
+    "cuisine": "Indian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 283,
+    "restaurant_name": "Restaurant_283",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 284,
+    "restaurant_name": "Restaurant_284",
+    "cuisine": "Indian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 285,
+    "restaurant_name": "Restaurant_285",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 286,
+    "restaurant_name": "Restaurant_286",
+    "cuisine": "Italian",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 287,
+    "restaurant_name": "Restaurant_287",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 288,
+    "restaurant_name": "Restaurant_288",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 289,
+    "restaurant_name": "Restaurant_289",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 290,
+    "restaurant_name": "Restaurant_290",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 291,
+    "restaurant_name": "Restaurant_291",
+    "cuisine": "Mexican",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 292,
+    "restaurant_name": "Restaurant_292",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 293,
+    "restaurant_name": "Restaurant_293",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 294,
+    "restaurant_name": "Restaurant_294",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 295,
+    "restaurant_name": "Restaurant_295",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 296,
+    "restaurant_name": "Restaurant_296",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 297,
+    "restaurant_name": "Restaurant_297",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 298,
+    "restaurant_name": "Restaurant_298",
+    "cuisine": "Mexican",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 299,
+    "restaurant_name": "Restaurant_299",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 300,
+    "restaurant_name": "Restaurant_300",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 301,
+    "restaurant_name": "Restaurant_301",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 302,
+    "restaurant_name": "Restaurant_302",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 303,
+    "restaurant_name": "Restaurant_303",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 304,
+    "restaurant_name": "Restaurant_304",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 305,
+    "restaurant_name": "Restaurant_305",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 306,
+    "restaurant_name": "Restaurant_306",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 307,
+    "restaurant_name": "Restaurant_307",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 308,
+    "restaurant_name": "Restaurant_308",
+    "cuisine": "Italian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 309,
+    "restaurant_name": "Restaurant_309",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 310,
+    "restaurant_name": "Restaurant_310",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 311,
+    "restaurant_name": "Restaurant_311",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 312,
+    "restaurant_name": "Restaurant_312",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 313,
+    "restaurant_name": "Restaurant_313",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 314,
+    "restaurant_name": "Restaurant_314",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 315,
+    "restaurant_name": "Restaurant_315",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 316,
+    "restaurant_name": "Restaurant_316",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 317,
+    "restaurant_name": "Restaurant_317",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 318,
+    "restaurant_name": "Restaurant_318",
+    "cuisine": "Indian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 319,
+    "restaurant_name": "Restaurant_319",
+    "cuisine": "Indian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 320,
+    "restaurant_name": "Restaurant_320",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 321,
+    "restaurant_name": "Restaurant_321",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 322,
+    "restaurant_name": "Restaurant_322",
+    "cuisine": "Italian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 323,
+    "restaurant_name": "Restaurant_323",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 324,
+    "restaurant_name": "Restaurant_324",
+    "cuisine": "Mexican",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 325,
+    "restaurant_name": "Restaurant_325",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 326,
+    "restaurant_name": "Restaurant_326",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 327,
+    "restaurant_name": "Restaurant_327",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 328,
+    "restaurant_name": "Restaurant_328",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 329,
+    "restaurant_name": "Restaurant_329",
+    "cuisine": "Chinese",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 330,
+    "restaurant_name": "Restaurant_330",
+    "cuisine": "Italian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 331,
+    "restaurant_name": "Restaurant_331",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 332,
+    "restaurant_name": "Restaurant_332",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 333,
+    "restaurant_name": "Restaurant_333",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 334,
+    "restaurant_name": "Restaurant_334",
+    "cuisine": "Indian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 335,
+    "restaurant_name": "Restaurant_335",
+    "cuisine": "Italian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 336,
+    "restaurant_name": "Restaurant_336",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 337,
+    "restaurant_name": "Restaurant_337",
+    "cuisine": "Mexican",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 338,
+    "restaurant_name": "Restaurant_338",
+    "cuisine": "Mexican",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 339,
+    "restaurant_name": "Restaurant_339",
+    "cuisine": "Indian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 340,
+    "restaurant_name": "Restaurant_340",
+    "cuisine": "Chinese",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 341,
+    "restaurant_name": "Restaurant_341",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 342,
+    "restaurant_name": "Restaurant_342",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 343,
+    "restaurant_name": "Restaurant_343",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 344,
+    "restaurant_name": "Restaurant_344",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 345,
+    "restaurant_name": "Restaurant_345",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 346,
+    "restaurant_name": "Restaurant_346",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 347,
+    "restaurant_name": "Restaurant_347",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 348,
+    "restaurant_name": "Restaurant_348",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 349,
+    "restaurant_name": "Restaurant_349",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 350,
+    "restaurant_name": "Restaurant_350",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 351,
+    "restaurant_name": "Restaurant_351",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 352,
+    "restaurant_name": "Restaurant_352",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 353,
+    "restaurant_name": "Restaurant_353",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 354,
+    "restaurant_name": "Restaurant_354",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 355,
+    "restaurant_name": "Restaurant_355",
+    "cuisine": "Indian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 356,
+    "restaurant_name": "Restaurant_356",
+    "cuisine": "Indian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 357,
+    "restaurant_name": "Restaurant_357",
+    "cuisine": "Italian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 358,
+    "restaurant_name": "Restaurant_358",
+    "cuisine": "Indian",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 359,
+    "restaurant_name": "Restaurant_359",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 360,
+    "restaurant_name": "Restaurant_360",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 361,
+    "restaurant_name": "Restaurant_361",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 362,
+    "restaurant_name": "Restaurant_362",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 363,
+    "restaurant_name": "Restaurant_363",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 364,
+    "restaurant_name": "Restaurant_364",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 365,
+    "restaurant_name": "Restaurant_365",
+    "cuisine": "Italian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 366,
+    "restaurant_name": "Restaurant_366",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 367,
+    "restaurant_name": "Restaurant_367",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 368,
+    "restaurant_name": "Restaurant_368",
+    "cuisine": "Indian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 369,
+    "restaurant_name": "Restaurant_369",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 370,
+    "restaurant_name": "Restaurant_370",
+    "cuisine": "Chinese",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 371,
+    "restaurant_name": "Restaurant_371",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 372,
+    "restaurant_name": "Restaurant_372",
+    "cuisine": "Italian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 373,
+    "restaurant_name": "Restaurant_373",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 374,
+    "restaurant_name": "Restaurant_374",
+    "cuisine": "Mexican",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 375,
+    "restaurant_name": "Restaurant_375",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 376,
+    "restaurant_name": "Restaurant_376",
+    "cuisine": "Indian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 377,
+    "restaurant_name": "Restaurant_377",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 378,
+    "restaurant_name": "Restaurant_378",
+    "cuisine": "Italian",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 379,
+    "restaurant_name": "Restaurant_379",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 380,
+    "restaurant_name": "Restaurant_380",
+    "cuisine": "Italian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 381,
+    "restaurant_name": "Restaurant_381",
+    "cuisine": "Italian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 382,
+    "restaurant_name": "Restaurant_382",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 383,
+    "restaurant_name": "Restaurant_383",
+    "cuisine": "Indian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 384,
+    "restaurant_name": "Restaurant_384",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 385,
+    "restaurant_name": "Restaurant_385",
+    "cuisine": "Chinese",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 386,
+    "restaurant_name": "Restaurant_386",
+    "cuisine": "Italian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 387,
+    "restaurant_name": "Restaurant_387",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 388,
+    "restaurant_name": "Restaurant_388",
+    "cuisine": "Indian",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 389,
+    "restaurant_name": "Restaurant_389",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 390,
+    "restaurant_name": "Restaurant_390",
+    "cuisine": "Mexican",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 391,
+    "restaurant_name": "Restaurant_391",
+    "cuisine": "Indian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 392,
+    "restaurant_name": "Restaurant_392",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 393,
+    "restaurant_name": "Restaurant_393",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 394,
+    "restaurant_name": "Restaurant_394",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 395,
+    "restaurant_name": "Restaurant_395",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 396,
+    "restaurant_name": "Restaurant_396",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 397,
+    "restaurant_name": "Restaurant_397",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 398,
+    "restaurant_name": "Restaurant_398",
+    "cuisine": "Indian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 399,
+    "restaurant_name": "Restaurant_399",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 400,
+    "restaurant_name": "Restaurant_400",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 401,
+    "restaurant_name": "Restaurant_401",
+    "cuisine": "Indian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 402,
+    "restaurant_name": "Restaurant_402",
+    "cuisine": "Mexican",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 403,
+    "restaurant_name": "Restaurant_403",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 404,
+    "restaurant_name": "Restaurant_404",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 405,
+    "restaurant_name": "Restaurant_405",
+    "cuisine": "Indian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 406,
+    "restaurant_name": "Restaurant_406",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 407,
+    "restaurant_name": "Restaurant_407",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 408,
+    "restaurant_name": "Restaurant_408",
+    "cuisine": "Mexican",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 409,
+    "restaurant_name": "Restaurant_409",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 410,
+    "restaurant_name": "Restaurant_410",
+    "cuisine": "Italian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 411,
+    "restaurant_name": "Restaurant_411",
+    "cuisine": "Indian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 412,
+    "restaurant_name": "Restaurant_412",
+    "cuisine": "Mexican",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 413,
+    "restaurant_name": "Restaurant_413",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 414,
+    "restaurant_name": "Restaurant_414",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 415,
+    "restaurant_name": "Restaurant_415",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 416,
+    "restaurant_name": "Restaurant_416",
+    "cuisine": "Chinese",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 417,
+    "restaurant_name": "Restaurant_417",
+    "cuisine": "Mexican",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 418,
+    "restaurant_name": "Restaurant_418",
+    "cuisine": "Chinese",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 419,
+    "restaurant_name": "Restaurant_419",
+    "cuisine": "Chinese",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 420,
+    "restaurant_name": "Restaurant_420",
+    "cuisine": "Italian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 421,
+    "restaurant_name": "Restaurant_421",
+    "cuisine": "Indian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 422,
+    "restaurant_name": "Restaurant_422",
+    "cuisine": "Mexican",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 423,
+    "restaurant_name": "Restaurant_423",
+    "cuisine": "Indian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 424,
+    "restaurant_name": "Restaurant_424",
+    "cuisine": "Indian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 425,
+    "restaurant_name": "Restaurant_425",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 426,
+    "restaurant_name": "Restaurant_426",
+    "cuisine": "Chinese",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 427,
+    "restaurant_name": "Restaurant_427",
+    "cuisine": "Indian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 428,
+    "restaurant_name": "Restaurant_428",
+    "cuisine": "Mexican",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 429,
+    "restaurant_name": "Restaurant_429",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 430,
+    "restaurant_name": "Restaurant_430",
+    "cuisine": "Mexican",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 431,
+    "restaurant_name": "Restaurant_431",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 432,
+    "restaurant_name": "Restaurant_432",
+    "cuisine": "Mexican",
+    "rating": 5.0
+  },
+  {
+    "restaurant_id": 433,
+    "restaurant_name": "Restaurant_433",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 434,
+    "restaurant_name": "Restaurant_434",
+    "cuisine": "Italian",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 435,
+    "restaurant_name": "Restaurant_435",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 436,
+    "restaurant_name": "Restaurant_436",
+    "cuisine": "Mexican",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 437,
+    "restaurant_name": "Restaurant_437",
+    "cuisine": "Indian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 438,
+    "restaurant_name": "Restaurant_438",
+    "cuisine": "Italian",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 439,
+    "restaurant_name": "Restaurant_439",
+    "cuisine": "Mexican",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 440,
+    "restaurant_name": "Restaurant_440",
+    "cuisine": "Mexican",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 441,
+    "restaurant_name": "Restaurant_441",
+    "cuisine": "Indian",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 442,
+    "restaurant_name": "Restaurant_442",
+    "cuisine": "Italian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 443,
+    "restaurant_name": "Restaurant_443",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 444,
+    "restaurant_name": "Restaurant_444",
+    "cuisine": "Chinese",
+    "rating": 4.7
+  },
+  {
+    "restaurant_id": 445,
+    "restaurant_name": "Restaurant_445",
+    "cuisine": "Indian",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 446,
+    "restaurant_name": "Restaurant_446",
+    "cuisine": "Indian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 447,
+    "restaurant_name": "Restaurant_447",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 448,
+    "restaurant_name": "Restaurant_448",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 449,
+    "restaurant_name": "Restaurant_449",
+    "cuisine": "Indian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 450,
+    "restaurant_name": "Restaurant_450",
+    "cuisine": "Mexican",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 451,
+    "restaurant_name": "Restaurant_451",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 452,
+    "restaurant_name": "Restaurant_452",
+    "cuisine": "Chinese",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 453,
+    "restaurant_name": "Restaurant_453",
+    "cuisine": "Chinese",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 454,
+    "restaurant_name": "Restaurant_454",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 455,
+    "restaurant_name": "Restaurant_455",
+    "cuisine": "Chinese",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 456,
+    "restaurant_name": "Restaurant_456",
+    "cuisine": "Chinese",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 457,
+    "restaurant_name": "Restaurant_457",
+    "cuisine": "Indian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 458,
+    "restaurant_name": "Restaurant_458",
+    "cuisine": "Italian",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 459,
+    "restaurant_name": "Restaurant_459",
+    "cuisine": "Italian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 460,
+    "restaurant_name": "Restaurant_460",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 461,
+    "restaurant_name": "Restaurant_461",
+    "cuisine": "Italian",
+    "rating": 4.6
+  },
+  {
+    "restaurant_id": 462,
+    "restaurant_name": "Restaurant_462",
+    "cuisine": "Italian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 463,
+    "restaurant_name": "Restaurant_463",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  },
+  {
+    "restaurant_id": 464,
+    "restaurant_name": "Restaurant_464",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 465,
+    "restaurant_name": "Restaurant_465",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 466,
+    "restaurant_name": "Restaurant_466",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 467,
+    "restaurant_name": "Restaurant_467",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 468,
+    "restaurant_name": "Restaurant_468",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 469,
+    "restaurant_name": "Restaurant_469",
+    "cuisine": "Italian",
+    "rating": 3.3
+  },
+  {
+    "restaurant_id": 470,
+    "restaurant_name": "Restaurant_470",
+    "cuisine": "Italian",
+    "rating": 3.6
+  },
+  {
+    "restaurant_id": 471,
+    "restaurant_name": "Restaurant_471",
+    "cuisine": "Indian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 472,
+    "restaurant_name": "Restaurant_472",
+    "cuisine": "Chinese",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 473,
+    "restaurant_name": "Restaurant_473",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 474,
+    "restaurant_name": "Restaurant_474",
+    "cuisine": "Mexican",
+    "rating": 3.5
+  },
+  {
+    "restaurant_id": 475,
+    "restaurant_name": "Restaurant_475",
+    "cuisine": "Italian",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 476,
+    "restaurant_name": "Restaurant_476",
+    "cuisine": "Mexican",
+    "rating": 3.4
+  },
+  {
+    "restaurant_id": 477,
+    "restaurant_name": "Restaurant_477",
+    "cuisine": "Indian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 478,
+    "restaurant_name": "Restaurant_478",
+    "cuisine": "Chinese",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 479,
+    "restaurant_name": "Restaurant_479",
+    "cuisine": "Indian",
+    "rating": 3.8
+  },
+  {
+    "restaurant_id": 480,
+    "restaurant_name": "Restaurant_480",
+    "cuisine": "Chinese",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 481,
+    "restaurant_name": "Restaurant_481",
+    "cuisine": "Indian",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 482,
+    "restaurant_name": "Restaurant_482",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 483,
+    "restaurant_name": "Restaurant_483",
+    "cuisine": "Chinese",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 484,
+    "restaurant_name": "Restaurant_484",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 485,
+    "restaurant_name": "Restaurant_485",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 486,
+    "restaurant_name": "Restaurant_486",
+    "cuisine": "Italian",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 487,
+    "restaurant_name": "Restaurant_487",
+    "cuisine": "Chinese",
+    "rating": 4.8
+  },
+  {
+    "restaurant_id": 488,
+    "restaurant_name": "Restaurant_488",
+    "cuisine": "Chinese",
+    "rating": 4.1
+  },
+  {
+    "restaurant_id": 489,
+    "restaurant_name": "Restaurant_489",
+    "cuisine": "Italian",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 490,
+    "restaurant_name": "Restaurant_490",
+    "cuisine": "Italian",
+    "rating": 3.7
+  },
+  {
+    "restaurant_id": 491,
+    "restaurant_name": "Restaurant_491",
+    "cuisine": "Chinese",
+    "rating": 3.0
+  },
+  {
+    "restaurant_id": 492,
+    "restaurant_name": "Restaurant_492",
+    "cuisine": "Italian",
+    "rating": 4.0
+  },
+  {
+    "restaurant_id": 493,
+    "restaurant_name": "Restaurant_493",
+    "cuisine": "Mexican",
+    "rating": 4.2
+  },
+  {
+    "restaurant_id": 494,
+    "restaurant_name": "Restaurant_494",
+    "cuisine": "Mexican",
+    "rating": 4.3
+  },
+  {
+    "restaurant_id": 495,
+    "restaurant_name": "Restaurant_495",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "restaurant_id": 496,
+    "restaurant_name": "Restaurant_496",
+    "cuisine": "Indian",
+    "rating": 3.1
+  },
+  {
+    "restaurant_id": 497,
+    "restaurant_name": "Restaurant_497",
+    "cuisine": "Mexican",
+    "rating": 4.4
+  },
+  {
+    "restaurant_id": 498,
+    "restaurant_name": "Restaurant_498",
+    "cuisine": "Chinese",
+    "rating": 3.9
+  },
+  {
+    "restaurant_id": 499,
+    "restaurant_name": "Restaurant_499",
+    "cuisine": "Mexican",
+    "rating": 4.9
+  },
+  {
+    "restaurant_id": 500,
+    "restaurant_name": "Restaurant_500",
+    "cuisine": "Chinese",
+    "rating": 3.2
+  }
+]
